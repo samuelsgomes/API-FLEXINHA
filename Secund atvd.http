@@ -1,0 +1,6 @@
+@Secund_atvd_HostAddress = http://localhost:5210
+
+GET {{Secund_atvd_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
